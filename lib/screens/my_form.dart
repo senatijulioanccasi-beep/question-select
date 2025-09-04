@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:question_select/utils/display_text.dart';
 import 'package:question_select/widgets/question_select.dart';
 import '../models/question.dart';
 
 class MyForm extends StatelessWidget {
   final _formKey = GlobalKey<FormState>();
 
+  // TODO: Podría extraerse a un archivo de mocks o fixtures si se reutiliza en más tests/demos.
   final QuestionJSON companyQuestion = (
     id: "q1",
     statementType: "text",
